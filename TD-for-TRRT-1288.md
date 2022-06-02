@@ -1,10 +1,10 @@
 This is a draft:
 
 The WLAN Access System 1.0 will be modified as follows.
-**bold** indicates added text.
-<s>strikethrough</s> indicates removed text.
+Text that is **bolded** indicates added content.
+Text that has a <s>strikethrough</s> indicates removed content.
 
-In Section "1.4 Uses Cases":
+## In Section "1.4 Uses Cases":
 
 
 **[USE CASE 1]   Standalone Device**
@@ -16,7 +16,7 @@ Distributed System
 
 ---
 
-In section "5.1.1 Modified SFRs":
+## In section "5.1.1 Modified SFRs":
 
 The SFRs listed in this section are defined in the NDcPP and relevant to the secure operation of the TOE.
 
@@ -69,7 +69,7 @@ The SFRs listed in this section are defined in the NDcPP and relevant to the sec
 
 ---
 
-In section "6.1.4 Consistency of Requirements":
+## In section "6.1.4 Consistency of Requirements":
 
 <center> Modified SFRs</center>
 
