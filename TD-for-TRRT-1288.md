@@ -4,6 +4,12 @@ The WLAN Access System 1.0 will be modified as follows.
 Text that is **bolded** indicates added content.
 Text that has a <s>strikethrough</s> indicates removed content.
 
+## In Section "1.1 Overview":
+<s>A TOE that conforms to a Protection Profile Configuration (PP-Configuration) containing this PP-Module must be a ‘Distributed TOE’ as defined in the NDcPP. The expectation for this PP-Module is that a WLAN AS must include a controller and one or more access points (APs).</s>
+
+A TOE that conforms to a Protection Profile Configuration (PP-Configuration) containing this PP-Module can either be a standalone or distributed TOE as defined in the NDcPP. The expectation for this PP-Module is that a WLAN AS must include a controller and one or more access points (APs).</s>
+
+
 ## In Section "1.4 Uses Cases":
 
 
