@@ -72,6 +72,18 @@ The SFRs listed in this section are defined in the NDcPP and relevant to the sec
 
 <s> 5.1.1.3 </s> Cryptographic Support (FCS)
 
+---
+
+## In section "5.3 TOE Security Functional Requirements Rationale"
+
+<table><tr><td>O.AUTHENTICATION</td><td><s>FCO_CPC_EXT.1 (from Base-PP)</s></td><td><s>FCO_CPC_EXT.1 supports the objective by requiring the TSF to implement a mechanism that authenticates its distributed components to each other.</s></td></tr></table>
+
+<table><tr><td rowspan="3">O.SYSTEM_​MONITORING</td>
+       <td>FAU_GEN.1/WLAN</td>
+       <td>FAU_GEN.1/WLAN supports the objective by requiring the TSF to generate audit records for security-relevant WLAN behavior.</td></tr>
+       <tr><td><s>FAU_GEN_EXT.1 (modified from Base-PP)</s></td><td><s>FAU_GEN_EXT.1 supports the objective by requiring the TSF to generate appropriate security-relevant auditable events on each of its distributed components.</s></td></tr>
+       <tr><td><s>FAU_STG_EXT.1 (modified from Base-PP)</s></td><td><s>FAU_STG_EXT.1 supports the objective by defining how distributed TOE components store their generated audit records.</s></td></tr></table>
+
 
 ---
 
